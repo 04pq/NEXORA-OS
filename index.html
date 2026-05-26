@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEXORA OS</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h1 class="logo">
+NEXORA
+</h1>
+
+<button class="menu-btn active"
+onclick="showPage('gamingPage')">
+
+🎮 GAMING CONTROL
+
+</button>
+
+<button class="menu-btn"
+onclick="showPage('taskPage')">
+
+📋 TASK MANAGER
+
+</button>
+
+<button class="menu-btn"
+onclick="showPage('performancePage')">
+
+⚡ PERFORMANCE
+
+</button>
+
+<button class="menu-btn"
+onclick="showPage('focusPage')">
+
+🧠 FOCUS MODE
+
+</button>
+
+<button class="menu-btn"
+onclick="showPage('workspacePage')">
+
+💻 WORKSPACE
+
+</button>
+
+<button class="menu-btn"
+onclick="showPage('startupPage')">
+
+🚀 SMART STARTUP
+
+</button>
+
+<button class="menu-btn"
+onclick="showPage('tipsPage')">
+
+💡 PC TIPS
+
+</button>
+
+<button class="menu-btn"
+onclick="showPage('settingsPage')">
+
+⚙ SETTINGS
+
+</button>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+<!-- TOPBAR -->
+
+<div class="topbar">
+
+<div class="stat">
+⚡ MODE : DEFAULT
+</div>
+
+<div class="stat">
+🧠 CPU : 32%
+</div>
+
+<div class="stat">
+🚀 RAM : 61%
+</div>
+
+<div class="stat">
+🎮 FPS : 144
+</div>
+
+<div class="stat" id="clock">
+🕒 00:00
+</div>
+
+</div>
+
+<!-- GAMING PAGE -->
+
+<div id="gamingPage" class="page active-page">
+
+<h2 class="title">
+Gaming Control Panel
+</h2>
+
+<div class="cards">
+
+<!-- CARD -->
+
+<div class="card">
+
+<h3>
+FIVE M
+</h3>
+
+<p>
+Launch FiveM + Discord + Steam
+and close unnecessary background apps
+for maximum performance.
+</p>
+
+<button onclick="launchMode('FIVE M')">
+LAUNCH
+</button>
+
+<button class="reset-btn"
+onclick="resetDefault()">
+RESET DEFAULT
+</button>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card">
+
+<h3>
+LOW RAM
+</h3>
+
+<p>
+Optimize RAM usage
+and disable heavy background processes.
+</p>
+
+<button onclick="launchMode('LOW RAM')">
+LAUNCH
+</button>
+
+<button class="reset-btn"
+onclick="resetDefault()">
+RESET DEFAULT
+</button>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card">
+
+<h3>
+BOOST FPS
+</h3>
+
+<p>
+Improve gaming performance
+with advanced optimization systems.
+</p>
+
+<button onclick="launchMode('BOOST FPS')">
+LAUNCH
+</button>
+
+<button class="reset-btn"
+onclick="resetDefault()">
+RESET DEFAULT
+</button>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card">
+
+<h3>
+STREAM MODE
+</h3>
+
+<p>
+Perfect mode for streaming,
+recording, and content creation.
+</p>
+
+<button onclick="launchMode('STREAM MODE')">
+LAUNCH
+</button>
+
+<button class="reset-btn"
+onclick="resetDefault()">
+RESET DEFAULT
+</button>
+
+</div>
+
+<!-- CUSTOM MODES -->
+
+<div class="card">
+
+<h3>
+CUSTOM MODES
+</h3>
+
+<p>
+Create unlimited custom gaming modes
+with personalized launch systems.
+</p>
+
+<div class="custom-mode-box">
+
+<input
+type="text"
+id="customModeInput"
+placeholder="ENTER MODE NAME">
+
+<button onclick="createMode()">
+CREATE
+</button>
+
+</div>
+
+</div>
+
+<!-- CUSTOM MODES CONTAINER -->
+
+<div id="customModesContainer"></div>
+
+</div>
+
+</div>
+
+<!-- TASK PAGE -->
+
+<div id="taskPage" class="page">
+
+<h2 class="title">
+Task Manager
+</h2>
+
+<div class="task-box">
+
+<input type="text"
+placeholder="Task Title">
+
+<textarea
+placeholder="Task Description">
+</textarea>
+
+<select>
+
+<option>
+Important & Urgent
+</option>
+
+<option>
+Important
+</option>
+
+<option>
+Medium
+</option>
+
+<option>
+Quick Task
+</option>
+
+<option>
+Later
+</option>
+
+</select>
+
+<button>
+CREATE TASK
+</button>
+
+</div>
+
+</div>
+
+<!-- PERFORMANCE PAGE -->
+
+<div id="performancePage" class="page">
+
+<h2 class="title">
+Performance
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+RAM USAGE
+</h3>
+
+<p>
+Live RAM monitoring system
+coming soon with real-time analytics.
+</p>
+
+<button>
+SCAN MEMORY
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+CPU USAGE
+</h3>
+
+<p>
+Track processor performance
+with futuristic monitoring systems.
+</p>
+
+<button>
+CHECK CPU
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+GPU STATUS
+</h3>
+
+<p>
+Advanced GPU monitoring
+and optimization systems.
+</p>
+
+<button>
+SCAN GPU
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FOCUS PAGE -->
+
+<div id="focusPage" class="page">
+
+<h2 class="title">
+Focus Mode
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+POMODORO TIMER
+</h3>
+
+<p>
+Stay focused and productive
+using advanced focus sessions.
+</p>
+
+<button>
+START FOCUS
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+DISTRACTION BLOCKER
+</h3>
+
+<p>
+Block notifications and unnecessary apps
+during work sessions.
+</p>
+
+<button>
+ACTIVATE
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- WORKSPACE PAGE -->
+
+<div id="workspacePage" class="page">
+
+<h2 class="title">
+Workspace
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+GAMING WORKSPACE
+</h3>
+
+<p>
+Gaming focused environment
+with maximum immersion.
+</p>
+
+<button>
+OPEN
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+CODING WORKSPACE
+</h3>
+
+<p>
+Minimal coding setup
+optimized for productivity.
+</p>
+
+<button>
+OPEN
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+STUDY WORKSPACE
+</h3>
+
+<p>
+Clean study environment
+for focus and organization.
+</p>
+
+<button>
+OPEN
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SMART STARTUP PAGE -->
+
+<div id="startupPage" class="page">
+
+<h2 class="title">
+Smart Startup
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+AUTO START
+</h3>
+
+<p>
+Smart application startup system
+based on your selected mode.
+</p>
+
+<button>
+ENABLE
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+BACKGROUND CONTROL
+</h3>
+
+<p>
+Automatically disable
+unnecessary startup applications.
+</p>
+
+<button>
+OPTIMIZE
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- TIPS PAGE -->
+
+<div id="tipsPage" class="page">
+
+<h2 class="title">
+PC Tips
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+FAST BROWSER
+</h3>
+
+<p>
+Use Brave Browser
+for better speed and lower RAM usage.
+</p>
+
+<button>
+READ MORE
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+BETTER FPS
+</h3>
+
+<p>
+Close unnecessary background apps
+before launching games.
+</p>
+
+<button>
+OPTIMIZE
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+STORAGE
+</h3>
+
+<p>
+Keep at least 15% free storage
+for better Windows performance.
+</p>
+
+<button>
+CHECK STORAGE
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SETTINGS PAGE -->
+
+<div id="settingsPage" class="page">
+
+<h2 class="title">
+Settings
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+THEME SETTINGS
+</h3>
+
+<p>
+Customize NEXORA OS appearance
+with futuristic themes.
+</p>
+
+<button>
+CUSTOMIZE
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>
+SYSTEM SETTINGS
+</h3>
+
+<p>
+Configure advanced system preferences
+and startup behavior.
+</p>
+
+<button>
+OPEN SETTINGS
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
